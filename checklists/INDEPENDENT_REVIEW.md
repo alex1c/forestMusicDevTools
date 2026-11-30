@@ -87,3 +87,12 @@ A project can simultaneously have:
 and still contain release-blocking lifecycle or persistence defects that only an
 independent review surfaces. Treat independent review as a distinct gate, not as
 a duplicate of automated testing.
+
+## Temporary workspace cleanup
+
+Independent audits and rechecks often create disposable worktrees or sibling
+directories. Prefer system TEMP for disposable copies. Before deleting a
+temporary audit workspace: archive unique reports, JSON evidence, screenshots,
+and e2e artifacts; then remove the temp tree and note the cleanup in the audit
+completion report. Do not leave persistent unexplained clones beside the
+canonical project workspace.

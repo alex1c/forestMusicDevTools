@@ -51,3 +51,11 @@
 - [ ] Use root cause -> minimal fix -> regression test for serious defects.
 - [ ] Promote cross-project lessons to ForestMusic DevTools.
 - [ ] Keep application-specific lessons in the application repository.
+
+## Workspace hygiene
+
+- [ ] Prefer the existing project workspace; create additional Git worktrees only when justified.
+- [ ] Use system TEMP for disposable independent audits or reviews; avoid persistent sibling clones under the projects root without a documented reason.
+- [ ] Preserve important audit/QA evidence (reports, JSON, screenshots, e2e artifacts) in a dated archive before deleting temporary workspaces.
+- [ ] Remove temporary audit workspaces after acceptance; record cleanup in the audit/completion report.
+- [ ] Never create persistent repository clones without justification.
