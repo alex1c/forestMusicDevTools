@@ -6,9 +6,12 @@ ForestMusic Android/RuStore projects.
 
 ## Who uses it
 
-- Cursor: primary implementation, UI and integration work.
-- Codex: algorithmic checkpoints where useful, root-cause audits, Android QA
-  and release verification.
+- Cursor: **default** implementation, UI, integration, and routine verification.
+- Codex: reserved for **major** phase/release audits and genuinely difficult
+  technical problems (see [Independent Review](checklists/INDEPENDENT_REVIEW.md)).
+- Git checkpoints do **not** automatically require Codex; additional audits
+  outside the agreed plan need owner approval; do not repeat completed audits
+  without material changes.
 - GitHub: source of truth for the project and for this DevTools repository.
 
 ## Start a new project

@@ -6,6 +6,21 @@ Green automated tests, static gates, and even a successful physical smoke pass
 do **not** replace an independent architectural review when the product contains
 lifecycle-sensitive systems.
 
+## Owner-directed agent usage (Cursor default; Codex selective)
+
+Recorded 2026-12-01 for ForestMusic and aligned first-calc Shift Work practice:
+
+- **Cursor** is the default implementation and verification agent.
+- **Git checkpoints do not automatically require Codex.**
+- Routine fixes and minor regressions are verified by **Cursor**.
+- **Codex** is reserved for major phase / release audits and genuinely difficult technical problems.
+- Additional independent audits outside the agreed plan require **owner approval**.
+- Avoid repeating previously completed audits without material changes.
+
+This does **not** weaken the mandatory independent review gate below for
+substantial release candidates that include persistence, ads/analytics,
+complex lifecycle, payments, or sensitive release configuration.
+
 ## When this checkpoint is mandatory
 
 Require an independent Codex (or equivalent outsider) code review before release
