@@ -29,7 +29,7 @@ For a project such as `myNewAppRuStore`:
    device validation.
 
 Projects should record the exact version used, for example:
-ForestMusic DevTools: v1.2.0.
+ForestMusic DevTools: v1.4.0.
 
 ## Windows PowerShell 5.1 compatibility
 
@@ -88,8 +88,10 @@ Account/category eligibility must therefore be validated **before building**.
   binary-safe physical screenshots and final listing asset QA.
 - [Ads monetization policy](playbooks/ADS_MONETIZATION_POLICY.md):
   availability-first commercial rules for Yandex ads across ForestMusic apps.
-- [Google UMP + Yandex](playbooks/GOOGLE_UMP_YANDEX.md): preferred Play
-  regional consent via UMP/TCF without custom GeoIP.
+- [Yandex international monetization](playbooks/YANDEX_INTERNATIONAL_MONETIZATION.md):
+  Yandex/Yango demand research, demo vs commercial fill, OPPO VPN plan (awaiting owner approval).
+- [Google UMP + Yandex](playbooks/GOOGLE_UMP_YANDEX.md): **paused** /
+  preserved UMP+TCF architecture (no AdMob while Yandex-only).
 - [Ads and bottom layout](playbooks/ADS_AND_BOTTOM_LAYOUT.md): banner slots,
   safe area and physical layout rules.
 - [Project bootstrap](checklists/PROJECT_BOOTSTRAP.md): new-project setup.
@@ -104,6 +106,12 @@ Account/category eligibility must therefore be validated **before building**.
 - [PS 5.1 encoding validator](scripts/android/validate-ps51-encoding.ps1):
   ASCII-safe / parser check for executable helpers.
 - [React Native/Expo template notes](templates/react-native-expo/README.md).
+
+## Version 1.4.0
+
+See [VERSION](VERSION). Research release: Yandex-only international monetization
+playbook; Google UMP path paused/preserved; no AdMob while awaiting owner
+approval of country priorities and consent approach.
 
 ## Version 1.2.0
 

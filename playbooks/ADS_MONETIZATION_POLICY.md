@@ -1,6 +1,7 @@
 # ForestMusic advertising monetization policy
 
 **Status:** Owner-approved commercial policy (2026-12-02).  
+**2026-12-02 update:** Owner paused Google UMP / AdMob setup. **Yandex Mobile Ads remains the only advertising provider.** International monetization research: [YANDEX_INTERNATIONAL_MONETIZATION.md](./YANDEX_INTERNATIONAL_MONETIZATION.md). UMP plan preserved but not active: [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md).  
 **Applies to:** all future ForestMusic Android apps (RuStore and Google Play) that ship Yandex Mobile Ads (or equivalent).  
 **Companion:** layout rules remain in [ADS_AND_BOTTOM_LAYOUT.md](./ADS_AND_BOTTOM_LAYOUT.md).  
 **App-specific plan example:** Shift Calendar `docs/google-play/ADS_AVAILABILITY_FIRST_POLICY_PLAN.md`.
@@ -20,15 +21,15 @@ Maximize **lawful** advertising availability. Do **not** add voluntary universal
 ## Technical principles
 
 - Separate **advertising availability**, **personalization consent**, and **analytics consent** in storage, gates, and UI.
-- **Google Play:** prefer **Google UMP** to decide whether consent / privacy options are required (see [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md)). Do not build a custom GeoIP / country-detection service for this.
+- **Advertising provider:** Yandex Mobile Ads only (owner 2026-12-02). No AdMob ad-serving SDK / units unless the owner later reverses this.
+- **Google Play consent (current):** do **not** configure AdMob or activate UMP while paused. Use Yandex-documented `setUserConsent` (+ optional future certified CMP). See [YANDEX_INTERNATIONAL_MONETIZATION.md](./YANDEX_INTERNATIONAL_MONETIZATION.md) §5.
+- **Google UMP:** architecture preserved for possible future use ([GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md)) — **paused**; requires AdMob APPLICATION_ID even without AdMob units.
 - **RuStore:** keep STANDARD monetization; do not require UMP.
-- UMP may ship **without serving AdMob ads**, but an AdMob application id + Privacy & messaging config are required for UMP messages.
-- No GPS permissions for jurisdiction.
-- No paid third-party CMP (UMP is Google’s free certified CMP SDK).
+- No GPS / custom GeoIP for jurisdiction.
 - Do not use device language / UI locale as proof of jurisdiction.
 - Do not bypass mandatory consent or SDK requirements.
 - Do not assume `setUserConsent(false)` eliminates regulated data processing; still pass an honest value every cold launch.
-- Do not treat UMP `OBTAINED` as unconditional personalization consent — use TCF purpose/vendor signals.
+- Do not treat UMP `OBTAINED` as unconditional personalization consent if/when UMP is resumed — use TCF purpose/vendor signals.
 
 ## Privacy UI
 
@@ -53,7 +54,8 @@ Maximize **lawful** advertising availability. Do **not** add voluntary universal
 
 ## Related playbooks
 
-- [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md) — UMP + Yandex TCF integration rules.
+- [YANDEX_INTERNATIONAL_MONETIZATION.md](./YANDEX_INTERNATIONAL_MONETIZATION.md) — Yandex/Yango international demand research + OPPO VPN plan.
+- [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md) — paused UMP + Yandex TCF architecture (preserved).
 - [ADS_AND_BOTTOM_LAYOUT.md](./ADS_AND_BOTTOM_LAYOUT.md) — banner geometry.
 - [GOOGLE_PLAY_PUBLICATION.md](./GOOGLE_PLAY_PUBLICATION.md) — Play gates, Data Safety.
 - [PRIVACY_POLICY_CENTER.md](./PRIVACY_POLICY_CENTER.md) — published privacy pages.
