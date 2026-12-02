@@ -135,10 +135,48 @@ Reference crop (1080×1920 AVD with bottom demo banner): cut status bar ~72px to
 
 - Place real launcher widgets from the QA app (Pixel/Nexus picker → Browse/`Обзор` →
   app row → expand → long-press preview → drop).
-- Widget size labels may be stacked vertically (`Shift — Today` / `Upcoming` / `Month`).
+- Widget size labels may be stacked vertically. Those labels must be translated for
+  every application locale (`values/strings.xml` plus `values-<locale>`), not left
+  as English-only chrome.
 - Prefer a home page that shows **Compact + Monthly** together for the widgets slot.
-- Widget chrome strings may stay English if the module has only `values/strings.xml`;
-  still show live schedule data from the QA snapshot.
+- On-widget schedule text comes from the app snapshot (selected language), including
+  when that language differs from the Android system language.
+- Persist the in-app locale for picker and configuration resources
+  (`LocaleManager.setApplicationLocales` on API 33+, `android:localeConfig`).
+  Configuration UI must resolve strings with that locale.
+- Localize built-in shift abbreviations. Do not translate user-defined shift names.
+- Refresh widgets after an in-app language change. Locale and snapshot must survive
+  process death, reboot, and widget refresh.
+- Keep existing privacy, wipe, and snapshot lifecycle guarantees.
+- Widget code must not initialize advertising or analytics.
+
+## Deterministic locale fixtures
+
+Do not prepare screenshot data by tapping language lists, rename buttons, or
+currency confirmations. That path leaks the previous locale’s names, currency,
+and hourly rate into the next capture.
+
+For every locale, a QA-only fixture must set and then prove:
+
+- Application language (including when it differs from the system language).
+- Profile names.
+- Shift names and abbreviations (built-in ids localized; custom names untouched).
+- Currency, hourly rate, and premium settings. Set the amount in that currency.
+  Do not convert from another currency and do not change production salary behavior.
+- Calendar pattern and overrides.
+
+Replace stored profiles and salary wholesale so a later locale cannot inherit
+the previous session. Fail the capture if the proof line or the on-screen
+currency / profile name does not match. The injection path must throw on a
+production app identity and must not ship as a user-facing control.
+
+Illustrative demo rates are fixture data, not market salary claims.
+
+## Selective regeneration
+
+Keep an approved icon, feature graphic, and caption layout. Regenerate only
+frames whose data, language, or widget chrome is wrong. Re-inspect every final
+frame after regeneration, not only the contact sheet.
 
 ## Automation pattern (reusable)
 
@@ -171,12 +209,13 @@ Generate `contact-sheets/<locale>.png` plus `contact-sheets/INDEX.png`.
 Visually check every frame (automation alone is insufficient):
 
 - [ ] Caption not truncated; glyphs present (especially DE/FR/PT-BR/PL)
-- [ ] No mixed-language chrome (except unavoidable system/widget edge cases)
-- [ ] No demo ads, debug overlays, or PII
+- [ ] No unintended mixed-language chrome
+- [ ] No debug overlays, test advertisements, or PII in the final frame
 - [ ] Full current-month calendar where required
 - [ ] Compare: graphical month + highlighted common offs
-- [ ] Salary: estimate, paid hours, premium breakdown
-- [ ] Widgets: real working launcher widgets
+- [ ] Salary: expected currency symbol and a total that matches the fixture rate
+- [ ] Profile names match the fixture, not a previous locale
+- [ ] Widgets: real launcher widgets, localized labels and built-in abbreviations
 - [ ] App UI remains the dominant area; no stretched UI
 - [ ] Icon 512 square fill; feature graphic 1024×500 RGB
 
@@ -193,6 +232,31 @@ system (theme, caption band, icon, feature graphic, AVD geometry).
 
 After approval, run the full locale batch without further intermediate design gates
 unless the owner reopens the design.
+
+## Lessons from Shift Calendar Phase 7.2
+
+These failures showed up only after a full 80-frame review. Other ForestMusic
+apps should treat them as default checks, not as optional polish.
+
+1. **UI setup is not a fixture.** Language rows, rename, and currency confirm
+   fail intermittently and leave the previous locale’s USD rate and profile
+   names in place. Write storage directly, then verify currency and names
+   before the screenshot. Abort that locale on mismatch.
+2. **One shared QA database contaminates the next locale.** Reset profiles,
+   salary, and language at the start of every locale. Do not append.
+3. **Native widget chrome is not the JS snapshot.** Picker labels, empty
+   states, and the configuration screen come from Android string resources and
+   follow the system locale unless the app sets per-app locales. Translate all
+   three widget types for every app locale.
+4. **Cyrillic in a non-Russian cell is usually stored demo data**, not a
+   translator. Built-in shift ids must render localized abbreviations. Custom
+   short names must stay as the user wrote them. Screenshot fixtures should use
+   built-in ids only.
+5. **A contact sheet hides bad frames.** Inspect all 80 images. Watch for store
+   sign-in sheets, ANR dialogs, and fullscreen demo interstitials. Cropping a
+   bottom banner is not the same as a clean frame.
+6. **Salary totals must be recomputed from the fixture**, not copied from the
+   previous locale’s screenshot. Changing currency must not convert old minors.
 
 ## Out of scope for this playbook
 
