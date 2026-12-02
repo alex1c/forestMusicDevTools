@@ -42,6 +42,14 @@ Status: lessons captured 2026-10-09 from the first closed-test submission of **�
 - Mapping/deobfuscation warning may be nonblocking, but if R8/ProGuard minification is enabled, archive/upload `mapping.txt` to make crashes and ANRs diagnosable.
 - Keep release artifacts out of Git unless explicitly intended.
 
+### Lessons — private data, wipe, native minSdk (Shift Calendar Phase 9.1)
+
+- Backup JSON files and DocumentPicker cache copies must participate in the same private-file ownership / wipe scrub as calendar exports. Do not leave delayed backup writes or stale share handoffs outside the wipe generation.
+- Every restore path (storage multiSet, provider reload, reminder reschedule) must respect the shared wipe generation. Pause-and-drain races must leave deletion successful with no resurrected profiles, salary, or reminders.
+- Avoid nested wipe-gate deadlocks: wipe bookkeeping must not call the user write gate.
+- Native Android code must be checked against `minSdk`. APIs such as `java.time` require core-library desugaring (or avoidance) on API 24/25. Desugaring configuration must live in an Expo config plugin so it survives `expo prebuild --clean` — do not raise minSdk merely to dodge the defect.
+- `npm audit` findings must distinguish **production APK/AAB runtime** exposure from development / CLI / Jest / Metro tooling. Never run `npm audit fix --force` on a release candidate.
+
 ## Gate 2.5 — international ASO (listing copy)
 
 - Follow [GOOGLE_PLAY_ASO.md](./GOOGLE_PLAY_ASO.md) for local keyword research, competitor notes, localized metadata, character-limit validation, evidence-based claims, and post-launch measurement.
