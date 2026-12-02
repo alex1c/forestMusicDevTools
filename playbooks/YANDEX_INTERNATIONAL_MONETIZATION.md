@@ -1,10 +1,10 @@
 # Yandex-only international monetization (research)
 
-**Status:** Research only — **awaiting owner approval**.  
+**Status:** Research baseline + **Phase 9.4 practical verification procedure** (owner VPN on OPPO).  
 **Date:** 2026-12-02  
-**Owner decision:** Pause Google UMP / AdMob path. **Yandex Mobile Ads remains the only advertising provider.**  
-**Scope:** Documentation + OPPO VPN test plan. No AdMob, no new ad SDK, no production code, no GeoIP, no APK/AAB.  
-**Preserved for later:** [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md) (paused, not deleted).  
+**Owner decision:** Pause Google UMP / AdMob path. **Yandex Mobile Ads remains the only advertising provider.** No separate Yango onboarding.  
+**App procedure:** `shiftCalendarRuStore/docs/google-play/PHASE_9_4_INTERNATIONAL_ADS_VERIFICATION.md`  
+**Preserved for later:** [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md) (paused; excluded from release config).  
 **Commercial policy:** [ADS_MONETIZATION_POLICY.md](./ADS_MONETIZATION_POLICY.md)
 
 ## Evidence rules
