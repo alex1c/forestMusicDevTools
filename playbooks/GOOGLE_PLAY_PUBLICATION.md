@@ -42,6 +42,11 @@ Status: lessons captured 2026-10-09 from the first closed-test submission of **�
 - Mapping/deobfuscation warning may be nonblocking, but if R8/ProGuard minification is enabled, archive/upload `mapping.txt` to make crashes and ANRs diagnosable.
 - Keep release artifacts out of Git unless explicitly intended.
 
+## Gate 2.5 — international ASO (listing copy)
+
+- Follow [GOOGLE_PLAY_ASO.md](./GOOGLE_PLAY_ASO.md) for local keyword research, competitor notes, localized metadata, character-limit validation, evidence-based claims, and post-launch measurement.
+- Do not invent search volumes. Do not claim features the binary does not ship. Keep visual assets governed by [GOOGLE_PLAY_VISUAL_ASSETS.md](./GOOGLE_PLAY_VISUAL_ASSETS.md).
+
 ## Gate 3 — Console: declarations, listing, closed test
 
 - Create application with correct developer profile, default language, category and support email.
