@@ -20,12 +20,15 @@ Maximize **lawful** advertising availability. Do **not** add voluntary universal
 ## Technical principles
 
 - Separate **advertising availability**, **personalization consent**, and **analytics consent** in storage, gates, and UI.
-- Prefer free, privacy-minimizing country / storefront signals (Play storefront country, store channel, optional SIM upgrade into regulated mode).
+- **Google Play:** prefer **Google UMP** to decide whether consent / privacy options are required (see [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md)). Do not build a custom GeoIP / country-detection service for this.
+- **RuStore:** keep STANDARD monetization; do not require UMP.
+- UMP may ship **without serving AdMob ads**, but an AdMob application id + Privacy & messaging config are required for UMP messages.
 - No GPS permissions for jurisdiction.
-- No paid CMP unless the owner explicitly revisits that ban.
+- No paid third-party CMP (UMP is Google’s free certified CMP SDK).
 - Do not use device language / UI locale as proof of jurisdiction.
 - Do not bypass mandatory consent or SDK requirements.
 - Do not assume `setUserConsent(false)` eliminates regulated data processing; still pass an honest value every cold launch.
+- Do not treat UMP `OBTAINED` as unconditional personalization consent — use TCF purpose/vendor signals.
 
 ## Privacy UI
 
@@ -50,6 +53,7 @@ Maximize **lawful** advertising availability. Do **not** add voluntary universal
 
 ## Related playbooks
 
+- [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md) — UMP + Yandex TCF integration rules.
 - [ADS_AND_BOTTOM_LAYOUT.md](./ADS_AND_BOTTOM_LAYOUT.md) — banner geometry.
 - [GOOGLE_PLAY_PUBLICATION.md](./GOOGLE_PLAY_PUBLICATION.md) — Play gates, Data Safety.
 - [PRIVACY_POLICY_CENTER.md](./PRIVACY_POLICY_CENTER.md) — published privacy pages.

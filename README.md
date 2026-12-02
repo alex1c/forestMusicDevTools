@@ -88,6 +88,8 @@ Account/category eligibility must therefore be validated **before building**.
   binary-safe physical screenshots and final listing asset QA.
 - [Ads monetization policy](playbooks/ADS_MONETIZATION_POLICY.md):
   availability-first commercial rules for Yandex ads across ForestMusic apps.
+- [Google UMP + Yandex](playbooks/GOOGLE_UMP_YANDEX.md): preferred Play
+  regional consent via UMP/TCF without custom GeoIP.
 - [Ads and bottom layout](playbooks/ADS_AND_BOTTOM_LAYOUT.md): banner slots,
   safe area and physical layout rules.
 - [Project bootstrap](checklists/PROJECT_BOOTSTRAP.md): new-project setup.
