@@ -54,6 +54,9 @@ Maximize **lawful** advertising availability. Do **not** add voluntary universal
 
 ## Related playbooks
 
+- [YANDEX_ADS_SDK_STANDARD.md](./YANDEX_ADS_SDK_STANDARD.md) — SDK version baseline + integration shape.
+- [YANDEX_ADS_PORTFOLIO.md](../inventory/YANDEX_ADS_PORTFOLIO.md) — portfolio version inventory.
+- [YANDEX_ADS_SDK_UPGRADE.md](../checklists/YANDEX_ADS_SDK_UPGRADE.md) — per-app upgrade QA.
 - [YANDEX_INTERNATIONAL_MONETIZATION.md](./YANDEX_INTERNATIONAL_MONETIZATION.md) — Yandex/Yango international demand research + OPPO VPN plan.
 - [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md) — paused UMP + Yandex TCF architecture (preserved).
 - [ADS_AND_BOTTOM_LAYOUT.md](./ADS_AND_BOTTOM_LAYOUT.md) — banner geometry.

@@ -29,7 +29,7 @@ For a project such as `myNewAppRuStore`:
    device validation.
 
 Projects should record the exact version used, for example:
-ForestMusic DevTools: v1.4.0.
+ForestMusic DevTools: v1.5.0.
 
 ## Windows PowerShell 5.1 compatibility
 
@@ -88,8 +88,14 @@ Account/category eligibility must therefore be validated **before building**.
   binary-safe physical screenshots and final listing asset QA.
 - [Ads monetization policy](playbooks/ADS_MONETIZATION_POLICY.md):
   availability-first commercial rules for Yandex ads across ForestMusic apps.
+- [Yandex Ads SDK standard](playbooks/YANDEX_ADS_SDK_STANDARD.md):
+  portfolio RN 8.7.0 / native 8.7.0 baseline, no forced 8.7.1 override, AI skills note.
+- [Yandex Ads SDK upgrade checklist](checklists/YANDEX_ADS_SDK_UPGRADE.md):
+  per-app upgrade and QA procedure.
+- [Yandex Ads portfolio inventory](inventory/YANDEX_ADS_PORTFOLIO.md):
+  read-only version matrix and recommended upgrade order.
 - [Yandex international monetization](playbooks/YANDEX_INTERNATIONAL_MONETIZATION.md):
-  Yandex/Yango demand research, demo vs commercial fill, OPPO VPN plan (awaiting owner approval).
+  Yandex/Yango demand research, demo vs commercial fill, OPPO VPN plan.
 - [Google UMP + Yandex](playbooks/GOOGLE_UMP_YANDEX.md): **paused** /
   preserved UMP+TCF architecture (no AdMob while Yandex-only).
 - [Ads and bottom layout](playbooks/ADS_AND_BOTTOM_LAYOUT.md): banner slots,
@@ -106,6 +112,12 @@ Account/category eligibility must therefore be validated **before building**.
 - [PS 5.1 encoding validator](scripts/android/validate-ps51-encoding.ps1):
   ASCII-safe / parser check for executable helpers.
 - [React Native/Expo template notes](templates/react-native-expo/README.md).
+
+## Version 1.5.0
+
+See [VERSION](VERSION). Portfolio Yandex Mobile Ads audit: SDK standard
+(RN 8.7.0 → native 8.7.0; do not force 8.7.1), upgrade checklist, inventory
+matrix, recommended wave order. No production app upgrades in this release.
 
 ## Version 1.4.0
 
