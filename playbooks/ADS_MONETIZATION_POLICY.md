@@ -96,6 +96,11 @@ Document parameters centrally. Example balanced baseline (Shift Calendar Phase 9
 4. **Verify store-exclusive native modules through dependency graphs and artifacts** (autolinking exclude, Gradle resolution, merged manifest). Do not rely on undocumented manual `package.json` edits; use a reproducible prepare/restore mechanism so RuStore builds cannot accidentally ship Play Billing.
 5. **Banner analytics deduplication must respect SDK refresh lifecycles.** Reset impression gates on each `onAdLoaded`; ignore stale request generations; do not add ad requests solely for analytics.
 
+## Phase 9.8.1 — async generation and transactional prepare
+
+- Stale asynchronous generations must never mutate current state, including failure paths (success / reject / finally).
+- Build preparation must be transactional and recoverable after partial failure (exact original bytes; do not depend solely on a marker that may never have been written).
+
 ## Related playbooks
 
 - [YANDEX_ADS_SDK_STANDARD.md](./YANDEX_ADS_SDK_STANDARD.md) — SDK version baseline + integration shape.

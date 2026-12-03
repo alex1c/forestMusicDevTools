@@ -29,7 +29,7 @@ For a project such as `myNewAppRuStore`:
    device validation.
 
 Projects should record the exact version used, for example:
-ForestMusic DevTools: v1.5.7.
+ForestMusic DevTools: v1.5.8.
 
 ## Owner policy (mandatory)
 
@@ -132,6 +132,13 @@ Account/category eligibility must therefore be validated **before building**.
 - [PS 5.1 encoding validator](scripts/android/validate-ps51-encoding.ps1):
   ASCII-safe / parser check for executable helpers.
 - [React Native/Expo template notes](templates/react-native-expo/README.md).
+
+## Version 1.5.8
+
+See [VERSION](VERSION). Phase 9.8.1 lessons: stale async generations must not
+mutate current state (including failure paths); store-native prepare must be
+transactional with recoverable exact `package.json` rollback.
+[ADS_MONETIZATION_POLICY.md](playbooks/ADS_MONETIZATION_POLICY.md).
 
 ## Version 1.5.7
 
