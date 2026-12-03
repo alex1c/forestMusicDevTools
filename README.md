@@ -106,6 +106,9 @@ Account/category eligibility must therefore be validated **before building**.
   route classification and Phase 7 gate for sensitive tools.
 - [Yandex international monetization](playbooks/YANDEX_INTERNATIONAL_MONETIZATION.md):
   Yandex/Yango demand research, demo vs commercial fill, OPPO VPN plan.
+- [Platform compliance and business-first](playbooks/PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md):
+  owner decision hierarchy; evidence template; EXTERNAL RISK ≠ auto-blocker; ads by default.
+- [AGENTS.md](AGENTS.md): mandatory agent entry points for compliance/monetization.
 - [Final regional consent decision](playbooks/FINAL_REGIONAL_CONSENT_DECISION.md):
   locked Yandex first-party baseline; Play Billing countryCode Q&A; architecture.
 - [Yandex first-party consent implementation](playbooks/YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md):
@@ -129,6 +132,13 @@ Account/category eligibility must therefore be validated **before building**.
 - [PS 5.1 encoding validator](scripts/android/validate-ps51-encoding.ps1):
   ASCII-safe / parser check for executable helpers.
 - [React Native/Expo template notes](templates/react-native-expo/README.md).
+
+## Version 1.5.6
+
+See [VERSION](VERSION). Platform compliance and business-first owner policy:
+binding MUST/SHALL only; recommendations evaluated commercially; unresolved
+external risks escalate to owner; advertising available by default
+([PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md](playbooks/PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md)).
 
 ## Version 1.5.4
 
