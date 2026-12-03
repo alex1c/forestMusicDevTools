@@ -29,7 +29,7 @@ For a project such as `myNewAppRuStore`:
    device validation.
 
 Projects should record the exact version used, for example:
-ForestMusic DevTools: v1.5.3.
+ForestMusic DevTools: v1.5.4.
 
 ## Windows PowerShell 5.1 compatibility
 
@@ -102,6 +102,8 @@ Account/category eligibility must therefore be validated **before building**.
   Yandex/Yango demand research, demo vs commercial fill, OPPO VPN plan.
 - [Final regional consent decision](playbooks/FINAL_REGIONAL_CONSENT_DECISION.md):
   locked Yandex first-party baseline; Play Billing countryCode Q&A; architecture.
+- [Yandex first-party consent implementation](playbooks/YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md):
+  reusable Phase 9.5 wiring standard for ForestMusic apps.
 - [Regional consent without AdMob](playbooks/REGIONAL_CONSENT_WITHOUT_ADMOB.md):
   CMP vendor matrix (consentmanager, iubenda, Usercentrics, OSS); closed —
   no further commercial CMP research.
@@ -121,6 +123,12 @@ Account/category eligibility must therefore be validated **before building**.
 - [PS 5.1 encoding validator](scripts/android/validate-ps51-encoding.ps1):
   ASCII-safe / parser check for executable helpers.
 - [React Native/Expo template notes](templates/react-native-expo/README.md).
+
+## Version 1.5.4
+
+See [VERSION](VERSION). Phase 9.5 implementation standard: reusable Yandex
+first-party consent + Play Billing country gating pattern for ForestMusic apps
+([YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md](playbooks/YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md)).
 
 ## Version 1.5.3
 

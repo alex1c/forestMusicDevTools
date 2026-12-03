@@ -1,6 +1,6 @@
 # Final regional consent decision (portfolio baseline)
 
-**Status:** Owner decision recorded **2026-12-03**. Research only — **no app implementation in this release.**  
+**Status:** Owner decision recorded **2026-12-03**. Implementation standard: [YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md](./YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md) (Phase 9.5).  
 **Decisions locked:**
 
 1. AdMob registration is unavailable → **Google UMP excluded**.  

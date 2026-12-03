@@ -4,6 +4,7 @@
 **2026-12-02 update:** Owner paused Google UMP / AdMob setup. **Yandex Mobile Ads remains the only advertising provider.** International monetization research: [YANDEX_INTERNATIONAL_MONETIZATION.md](./YANDEX_INTERNATIONAL_MONETIZATION.md). UMP plan preserved but not active: [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md).  
 **2026-12-03 update:** CMP research without AdMob — [REGIONAL_CONSENT_WITHOUT_ADMOB.md](./REGIONAL_CONSENT_WITHOUT_ADMOB.md). Portfolio default remains Yandex first-party `setUserConsent`; no free production app CMP met the mandatory criteria.  
 **2026-12-03 final decision:** [FINAL_REGIONAL_CONSENT_DECISION.md](./FINAL_REGIONAL_CONSENT_DECISION.md) — Yandex first-party baseline locked; stop CMP shopping; optional ephemeral Play Billing `countryCode` only for regulatory consent UI gating (never ads targeting / profiling / persistent country storage).  
+**2026-12-03 implementation:** [YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md](./YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md) — Phase 9.5 reusable wiring (Shift Calendar reference).  
 **Applies to:** all future ForestMusic Android apps (RuStore and Google Play) that ship Yandex Mobile Ads (or equivalent).  
 **Companion:** layout rules remain in [ADS_AND_BOTTOM_LAYOUT.md](./ADS_AND_BOTTOM_LAYOUT.md).  
 **App-specific plan example:** Shift Calendar `docs/google-play/ADS_AVAILABILITY_FIRST_POLICY_PLAN.md`.
