@@ -29,7 +29,13 @@ For a project such as `myNewAppRuStore`:
    device validation.
 
 Projects should record the exact version used, for example:
-ForestMusic DevTools: v1.5.5.
+ForestMusic DevTools: v1.5.6.
+
+## Owner policy (mandatory)
+
+Before proposing compliance restrictions or monetization cuts, agents must follow
+[PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md](playbooks/PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md)
+and [AGENTS.md](AGENTS.md).
 
 ## Windows PowerShell 5.1 compatibility
 

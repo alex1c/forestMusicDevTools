@@ -1,6 +1,7 @@
 # ForestMusic advertising monetization policy
 
 **Status:** Owner-approved commercial policy (2026-12-02).  
+**Compliance hierarchy:** [PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md](./PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md) — do not invent extra monetization restrictions.  
 **2026-12-02 update:** Owner paused Google UMP / AdMob setup. **Yandex Mobile Ads remains the only advertising provider.** International monetization research: [YANDEX_INTERNATIONAL_MONETIZATION.md](./YANDEX_INTERNATIONAL_MONETIZATION.md). UMP plan preserved but not active: [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md).  
 **2026-12-03 update:** CMP research without AdMob — [REGIONAL_CONSENT_WITHOUT_ADMOB.md](./REGIONAL_CONSENT_WITHOUT_ADMOB.md). Portfolio default remains Yandex first-party `setUserConsent`; no free production app CMP met the mandatory criteria.  
 **2026-12-03 final decision:** [FINAL_REGIONAL_CONSENT_DECISION.md](./FINAL_REGIONAL_CONSENT_DECISION.md) — Yandex first-party baseline locked; stop CMP shopping; optional ephemeral Play Billing `countryCode` only for regulatory consent UI gating (never ads targeting / profiling / persistent country storage).  

@@ -6,7 +6,8 @@
 1. AdMob registration is unavailable → **Google UMP excluded**.  
 2. No suitable **free production** CMP was found → **stop commercial CMP shopping** ([REGIONAL_CONSENT_WITHOUT_ADMOB.md](./REGIONAL_CONSENT_WITHOUT_ADMOB.md)).  
 3. **Yandex first-party consent** is the **portfolio baseline** for all ForestMusic Android apps that ship Yandex Mobile Ads.  
-4. Commercial policy unchanged: [ADS_MONETIZATION_POLICY.md](./ADS_MONETIZATION_POLICY.md) — maximize **lawful** advertising availability; restrict only where required; no voluntary global ads kill switch.
+4. Commercial policy unchanged: [ADS_MONETIZATION_POLICY.md](./ADS_MONETIZATION_POLICY.md) — maximize **lawful** advertising availability; restrict only where required; no voluntary global ads kill switch.  
+5. Compliance hierarchy: [PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md](./PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md) — do not invent CMP/UMP/geo restrictions without a binding source.
 
 This document answers the remaining technical questions with **official documentation references** and states the simplest supported architecture.
 
