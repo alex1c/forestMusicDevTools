@@ -85,8 +85,9 @@ Skills insert **demo** units when no block ID is given — always replace with t
 2. Failed loads: optional **bounded** remount retry only (e.g. 30/60/120s, max 3). Cancel timers on blur, unmount, background, disposal, or loss of ads eligibility.
 3. Wire `onAdImpression` for banner analytics; do not invent impressions from layout mount alone.
 4. Interstitial: attach `onAdShown` / `onAdImpression` / `onAdDismissed` / `onAdFailedToShow` **before** `show()`; wait for dismiss/fail — `show()` Promise is **not** dismiss.
+5. **Impression dedupe is per loaded creative:** each `onAdLoaded` opens a new impression window; duplicate `onAdImpression` for the same load emits once; SDK refresh → second legitimate impression. Stale generations must not emit.
 
-See [ADS_MONETIZATION_POLICY.md](./ADS_MONETIZATION_POLICY.md) § Phase 9.6.
+See [ADS_MONETIZATION_POLICY.md](./ADS_MONETIZATION_POLICY.md) § Phase 9.6 / 9.8.
 
 ## Out of scope
 

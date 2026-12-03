@@ -19,7 +19,8 @@
 3. Keep code in **session RAM only** — never AsyncStorage, logs, analytics, or ad requests.  
 4. Map to region → consent UI mode only.  
 5. Null / Billing failure → `UNKNOWN`.  
-6. **Exclude** Billing module from RuStore autolinking (`scripts/set-play-billing-autolink.cjs`).
+6. **Exclude** Billing module from RuStore by default; include only for Google Play via a **reproducible** prepare/restore script (Shift Calendar: `scripts/prepare-store-native.cjs`). Tracked `package.json` must stay RuStore-safe. Validate with dependency graphs + merged manifests — not manual one-off edits.
+7. Pin Play Billing Library to a **supported stable** release (see [deprecation FAQ](https://developer.android.com/google/play/billing/deprecation-faq)); document the publication deadline. Phase 9.8 reference: **8.3.0** (PBL 8 update deadline **2027-08-31**, extension **2027-11-01**).
 
 Official restrictions: [Play Billing integrate](https://developer.android.com/google/play/billing/integrate) — do not store; do not target/track/profile for advertising.
 
@@ -39,6 +40,8 @@ Official restrictions: [Play Billing integrate](https://developer.android.com/go
 3. Restore durable personalization + analytics purposes (policy version gate).  
 4. `setUserConsent(honestBoolean)` then location consent `false` then `initialize` when ads allowed.  
 5. Analytics independent.
+6. **Never** derive `setUserConsent(true)` from `adsAllowed` alone. Re-apply the authoritative personalization signal after async `initialize` so refusal wins races.
+7. QA: assert the native `setUserConsent` argument (mock or QA-only diag). UI appearance is not enough.
 
 ## Reuse checklist for new ForestMusic apps
 

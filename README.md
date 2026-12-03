@@ -29,7 +29,7 @@ For a project such as `myNewAppRuStore`:
    device validation.
 
 Projects should record the exact version used, for example:
-ForestMusic DevTools: v1.5.6.
+ForestMusic DevTools: v1.5.7.
 
 ## Owner policy (mandatory)
 
@@ -132,6 +132,16 @@ Account/category eligibility must therefore be validated **before building**.
 - [PS 5.1 encoding validator](scripts/android/validate-ps51-encoding.ps1):
   ASCII-safe / parser check for executable helpers.
 - [React Native/Expo template notes](templates/react-native-expo/README.md).
+
+## Version 1.5.7
+
+See [VERSION](VERSION). Phase 9.8 release-blocker lessons: advertising
+availability ≠ personalization consent; verify native `setUserConsent`
+arguments; check Play Billing support deadlines; store-exclusive native
+modules via dependency graphs; banner impression dedupe across SDK refresh.
+Playbooks: [ADS_MONETIZATION_POLICY.md](playbooks/ADS_MONETIZATION_POLICY.md),
+[YANDEX_ADS_SDK_STANDARD.md](playbooks/YANDEX_ADS_SDK_STANDARD.md),
+[YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md](playbooks/YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md).
 
 ## Version 1.5.6
 

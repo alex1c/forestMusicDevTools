@@ -88,6 +88,14 @@ Document parameters centrally. Example balanced baseline (Shift Calendar Phase 9
 - **Source-level** validation (app.json / Expo config) may run before prebuild.
 - **Generated native** validation (`android/app/build.gradle` versionName/versionCode) is **mandatory after prebuild** and must **fail** if artifacts are absent — never soft-skip.
 
+## Phase 9.8 — release-blocker lessons (reusable)
+
+1. **Advertising availability must never imply personalization consent.** `adsAllowed` / serve-after-refuse must not call `MobileAds.setUserConsent(true)`. Drive the SDK from the authoritative personalization decision (`yandexUserConsent` / purpose grant).
+2. **Verify actual SDK consent arguments at the native boundary** (`setUserConsent` mock / QA-only diag). UI consent state alone is insufficient evidence.
+3. **Check time-sensitive Google Play SDK support deadlines before release** (Billing Library deprecation FAQ). Prefer a supported stable pin with remaining publication runway; document the official deadline.
+4. **Verify store-exclusive native modules through dependency graphs and artifacts** (autolinking exclude, Gradle resolution, merged manifest). Do not rely on undocumented manual `package.json` edits; use a reproducible prepare/restore mechanism so RuStore builds cannot accidentally ship Play Billing.
+5. **Banner analytics deduplication must respect SDK refresh lifecycles.** Reset impression gates on each `onAdLoaded`; ignore stale request generations; do not add ad requests solely for analytics.
+
 ## Related playbooks
 
 - [YANDEX_ADS_SDK_STANDARD.md](./YANDEX_ADS_SDK_STANDARD.md) — SDK version baseline + integration shape.
