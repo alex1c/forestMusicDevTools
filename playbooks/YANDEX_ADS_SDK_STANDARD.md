@@ -34,7 +34,7 @@ Android native docs also note: if AppMetrica is used, keep AppMetrica **8.7.0+ w
 - Sticky banner + interstitial placements; demo vs production unit separation.
 - RuStore STANDARD monetization notice path.
 
-**Do not copy** Shift Calendar’s unresolved Google Play international / UMP consent experiments into other apps. Portfolio default for RuStore remains first-party STANDARD + honest `setUserConsent`. UMP stays paused ([GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md)).
+**Do not copy** Shift Calendar’s unresolved Google Play international / UMP consent experiments into other apps. Portfolio default is Yandex first-party STANDARD + honest `setUserConsent` ([FINAL_REGIONAL_CONSENT_DECISION.md](./FINAL_REGIONAL_CONSENT_DECISION.md)). UMP stays paused ([GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md)).
 
 ## Required integration shape (new work / upgrades)
 

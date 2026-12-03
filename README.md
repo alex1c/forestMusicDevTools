@@ -29,7 +29,7 @@ For a project such as `myNewAppRuStore`:
    device validation.
 
 Projects should record the exact version used, for example:
-ForestMusic DevTools: v1.5.2.
+ForestMusic DevTools: v1.5.3.
 
 ## Windows PowerShell 5.1 compatibility
 
@@ -100,9 +100,11 @@ Account/category eligibility must therefore be validated **before building**.
   route classification and Phase 7 gate for sensitive tools.
 - [Yandex international monetization](playbooks/YANDEX_INTERNATIONAL_MONETIZATION.md):
   Yandex/Yango demand research, demo vs commercial fill, OPPO VPN plan.
+- [Final regional consent decision](playbooks/FINAL_REGIONAL_CONSENT_DECISION.md):
+  locked Yandex first-party baseline; Play Billing countryCode Q&A; architecture.
 - [Regional consent without AdMob](playbooks/REGIONAL_CONSENT_WITHOUT_ADMOB.md):
-  CMP vendor matrix (consentmanager, iubenda, Usercentrics, OSS); Yandex
-  first-party sufficiency; portfolio default without UMP.
+  CMP vendor matrix (consentmanager, iubenda, Usercentrics, OSS); closed —
+  no further commercial CMP research.
 - [Google UMP + Yandex](playbooks/GOOGLE_UMP_YANDEX.md): **paused** /
   preserved UMP+TCF architecture (no AdMob while Yandex-only).
 - [Ads and bottom layout](playbooks/ADS_AND_BOTTOM_LAYOUT.md): banner slots,
@@ -119,6 +121,14 @@ Account/category eligibility must therefore be validated **before building**.
 - [PS 5.1 encoding validator](scripts/android/validate-ps51-encoding.ps1):
   ASCII-safe / parser check for executable helpers.
 - [React Native/Expo template notes](templates/react-native-expo/README.md).
+
+## Version 1.5.3
+
+See [VERSION](VERSION). Final regional consent decision: Yandex first-party
+baseline locked; optional ephemeral Play Billing `countryCode` for regulatory
+UI gating only (no store/target/profile); `setUserConsent(false)` still allows
+ad requests per Yandex personalized vs non-personalized bases; no further CMP
+shopping.
 
 ## Version 1.5.2
 

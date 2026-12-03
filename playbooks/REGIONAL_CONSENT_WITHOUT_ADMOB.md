@@ -1,6 +1,7 @@
 # Regional consent without AdMob (research)
 
-**Status:** Research only — 2026-12-03. **No implementation.**  
+**Status:** Research complete — 2026-12-03. **No implementation.**  
+**Superseding decision:** [FINAL_REGIONAL_CONSENT_DECISION.md](./FINAL_REGIONAL_CONSENT_DECISION.md) — Yandex first-party baseline locked; **do not** investigate further commercial CMPs.  
 **Owner constraint:** AdMob registration unavailable → **Google UMP excluded** from current release.  
 **Ads provider:** Yandex Mobile Ads only (`yandex-mobile-ads` **8.7.0**).  
 **Commercial policy:** [ADS_MONETIZATION_POLICY.md](./ADS_MONETIZATION_POLICY.md) — maximize **lawful** ad availability; add restrictions only where required; no voluntary global ads kill switch.  

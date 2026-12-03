@@ -102,7 +102,8 @@ SDK:
 
 **Finding:** Yandex does **not** provide a documented **free, IAB-certified CMP SDK** of its own. Without AdMob/UMP, the documented first-party path is **sample dialog + `setUserConsent`**, plus optional paid/third-party CMP for TCF. Partner GDPR page also asks publishers to update privacy policy, consents, and DPA: https://yandex.com/support/partner/en/gdpr-yan  
 
-**Deep dive (2026-12-03):** consentmanager / iubenda / Usercentrics / Didomi / OSS — none met free production + Expo RN + auto geo + RU-ready + TCF together. Full matrix and first-party sufficiency: [REGIONAL_CONSENT_WITHOUT_ADMOB.md](./REGIONAL_CONSENT_WITHOUT_ADMOB.md).  
+**Deep dive (2026-12-03):** consentmanager / iubenda / Usercentrics / Didomi / OSS — none met free production + Expo RN + auto geo + RU-ready + TCF together. Full matrix: [REGIONAL_CONSENT_WITHOUT_ADMOB.md](./REGIONAL_CONSENT_WITHOUT_ADMOB.md).  
+**Final decision:** [FINAL_REGIONAL_CONSENT_DECISION.md](./FINAL_REGIONAL_CONSENT_DECISION.md) — first-party baseline locked; optional Play Billing `countryCode` for consent UI only.  
 
 ---
 

@@ -3,7 +3,8 @@
 **Status:** **PAUSED** by owner (2026-12-02) — Yandex-only international monetization; **do not** register AdMob apps or add Google advertising dependencies.  
 **Preserved for possible future use** after owner approval.  
 **Active research track:** [YANDEX_INTERNATIONAL_MONETIZATION.md](./YANDEX_INTERNATIONAL_MONETIZATION.md)  
-**CMP alternatives without AdMob:** [REGIONAL_CONSENT_WITHOUT_ADMOB.md](./REGIONAL_CONSENT_WITHOUT_ADMOB.md)  
+**CMP alternatives without AdMob:** [REGIONAL_CONSENT_WITHOUT_ADMOB.md](./REGIONAL_CONSENT_WITHOUT_ADMOB.md) (research closed)  
+**Active portfolio baseline:** [FINAL_REGIONAL_CONSENT_DECISION.md](./FINAL_REGIONAL_CONSENT_DECISION.md)  
 **Commercial rules:** [ADS_MONETIZATION_POLICY.md](./ADS_MONETIZATION_POLICY.md)  
 **Reference implementation (paused):** Shift Calendar Phase 9.3 code may exist on branch; **do not** continue AdMob owner setup or treat UMP as the live Play policy until re-approved.  
 **Owner AdMob steps (RU, unused while paused):** `shiftCalendarRuStore/docs/google-play/ADMOB_UMP_OWNER_GUIDE_RU.md`
