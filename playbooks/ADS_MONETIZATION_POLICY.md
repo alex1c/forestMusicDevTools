@@ -2,6 +2,7 @@
 
 **Status:** Owner-approved commercial policy (2026-12-02).  
 **2026-12-02 update:** Owner paused Google UMP / AdMob setup. **Yandex Mobile Ads remains the only advertising provider.** International monetization research: [YANDEX_INTERNATIONAL_MONETIZATION.md](./YANDEX_INTERNATIONAL_MONETIZATION.md). UMP plan preserved but not active: [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md).  
+**2026-12-03 update:** CMP research without AdMob — [REGIONAL_CONSENT_WITHOUT_ADMOB.md](./REGIONAL_CONSENT_WITHOUT_ADMOB.md). Portfolio default remains Yandex first-party `setUserConsent`; no free production app CMP met the mandatory criteria.  
 **Applies to:** all future ForestMusic Android apps (RuStore and Google Play) that ship Yandex Mobile Ads (or equivalent).  
 **Companion:** layout rules remain in [ADS_AND_BOTTOM_LAYOUT.md](./ADS_AND_BOTTOM_LAYOUT.md).  
 **App-specific plan example:** Shift Calendar `docs/google-play/ADS_AVAILABILITY_FIRST_POLICY_PLAN.md`.
@@ -60,6 +61,7 @@ Maximize **lawful** advertising availability. Do **not** add voluntary universal
 - [YANDEX_ADS_PORTFOLIO.md](../inventory/YANDEX_ADS_PORTFOLIO.md) — portfolio version inventory.
 - [YANDEX_ADS_SDK_UPGRADE.md](../checklists/YANDEX_ADS_SDK_UPGRADE.md) — per-app upgrade QA.
 - [YANDEX_INTERNATIONAL_MONETIZATION.md](./YANDEX_INTERNATIONAL_MONETIZATION.md) — Yandex/Yango international demand research + OPPO VPN plan.
+- [REGIONAL_CONSENT_WITHOUT_ADMOB.md](./REGIONAL_CONSENT_WITHOUT_ADMOB.md) — CMP alternatives + Yandex first-party sufficiency (research).
 - [GOOGLE_UMP_YANDEX.md](./GOOGLE_UMP_YANDEX.md) — paused UMP + Yandex TCF architecture (preserved).
 - [ADS_AND_BOTTOM_LAYOUT.md](./ADS_AND_BOTTOM_LAYOUT.md) — banner geometry.
 - [GOOGLE_PLAY_PUBLICATION.md](./GOOGLE_PLAY_PUBLICATION.md) — Play gates, Data Safety.
