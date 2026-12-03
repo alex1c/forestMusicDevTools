@@ -55,6 +55,38 @@ Maximize **lawful** advertising availability. Do **not** add voluntary universal
 3. Re-check Play Data Safety and the live privacy policy before shipping monetization changes.
 4. Physical QA: personalization ON/OFF × analytics ON/OFF; confirm analytics never kills ads; confirm no voluntary ads kill switch on UNKNOWN/RU.
 
+## Phase 9.6 — revenue measurement & release hardening (reusable)
+
+Centralize tunable interstitial / banner parameters (cooldown, session cap, launch threshold, banner retry delays). Adjust only from measurement — not ad-hoc per screen.
+
+### Bounded banner retry
+
+- Yandex sticky banners: **strongly discourage** unrestricted reload from `onAdFailedToLoad`; if retries are required, **limit** them ([sticky banner RN](https://ads.yandex.com/helpcenter/en/dev/react-native/adaptive-sticky-banner)).
+- Reference schedule: **30s → 60s → 120s**, max **3** retries after the initial request.
+- No concurrent duplicate requests; cancel on blur / unmount / background / ads ineligibility; recheck policy + SDK readiness before each retry.
+- After a **successful** load, do **not** remount for retry — preserve **SDK-managed refresh**.
+- Personalization refusal is **not** advertising denial where policy still permits ads.
+
+### Advertising lifecycle analytics
+
+Use real SDK callbacks — never treat `show()` resolution as impression or dismiss.
+
+| Format | Events |
+|--------|--------|
+| Interstitial | `interstitial_requested`, `interstitial_loaded`, `interstitial_shown`, `interstitial_impression`, `interstitial_dismissed`, `interstitial_failed` |
+| Banner | `banner_requested`, `banner_loaded`, `banner_load_failed`, `banner_impression`, `banner_retry` |
+
+Rules: no duplicate events; stable `placement` / `trigger`; sanitized `error_category`; no schedule/salary/notes/profile/`countryCode`; analytics SDK stays permission-gated; ads remain independent of analytics.
+
+### Interstitial frequency (measurement baseline)
+
+Document parameters centrally. Example balanced baseline (Shift Calendar Phase 9.6): cooldown **90s**, max **5**/session, cold-launch threshold **6–10**. Keep protected screens, first-session protection, share-return trigger discipline, no splash / consecutive / delayed-wrong-screen ads.
+
+### Expo CNG release metadata
+
+- **Source-level** validation (app.json / Expo config) may run before prebuild.
+- **Generated native** validation (`android/app/build.gradle` versionName/versionCode) is **mandatory after prebuild** and must **fail** if artifacts are absent — never soft-skip.
+
 ## Related playbooks
 
 - [YANDEX_ADS_SDK_STANDARD.md](./YANDEX_ADS_SDK_STANDARD.md) — SDK version baseline + integration shape.

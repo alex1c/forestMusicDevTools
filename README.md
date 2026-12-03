@@ -29,7 +29,7 @@ For a project such as `myNewAppRuStore`:
    device validation.
 
 Projects should record the exact version used, for example:
-ForestMusic DevTools: v1.5.4.
+ForestMusic DevTools: v1.5.5.
 
 ## Windows PowerShell 5.1 compatibility
 

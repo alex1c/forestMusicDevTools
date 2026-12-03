@@ -79,6 +79,15 @@ Yandex publishes agent skills for Mobile Ads (native Android/iOS oriented):
 
 Skills insert **demo** units when no block ID is given — always replace with the app’s real `R-M-…` before release. Prefer ForestMusic DevTools + `shiftCalendarRuStore` patterns for RN/Expo; treat Yandex skills as an optional accelerator, not a superseding policy.
 
+## Banner retry & refresh (Phase 9.6)
+
+1. Sticky banners auto-refresh after a successful load — **do not** rebuild the view solely to “refresh.”
+2. Failed loads: optional **bounded** remount retry only (e.g. 30/60/120s, max 3). Cancel timers on blur, unmount, background, disposal, or loss of ads eligibility.
+3. Wire `onAdImpression` for banner analytics; do not invent impressions from layout mount alone.
+4. Interstitial: attach `onAdShown` / `onAdImpression` / `onAdDismissed` / `onAdFailedToShow` **before** `show()`; wait for dismiss/fail — `show()` Promise is **not** dismiss.
+
+See [ADS_MONETIZATION_POLICY.md](./ADS_MONETIZATION_POLICY.md) § Phase 9.6.
+
 ## Out of scope
 
 - AdMob registration or UMP enablement.  
