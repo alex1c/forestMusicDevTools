@@ -29,7 +29,7 @@ For a project such as `myNewAppRuStore`:
    device validation.
 
 Projects should record the exact version used, for example:
-ForestMusic DevTools: v1.5.0.
+ForestMusic DevTools: v1.5.1.
 
 ## Windows PowerShell 5.1 compatibility
 
@@ -94,6 +94,10 @@ Account/category eligibility must therefore be validated **before building**.
   per-app upgrade and QA procedure.
 - [Yandex Ads portfolio inventory](inventory/YANDEX_ADS_PORTFOLIO.md):
   read-only version matrix and recommended upgrade order.
+- [Yandex web ads privacy](playbooks/YANDEX_WEB_ADS_PRIVACY.md):
+  Partner Support 2026-12-03 record; controls vs isolation; route categories.
+- [Web ads privacy checklist](checklists/WEB_ADS_PRIVACY_CHECKLIST.md):
+  route classification and Phase 7 gate for sensitive tools.
 - [Yandex international monetization](playbooks/YANDEX_INTERNATIONAL_MONETIZATION.md):
   Yandex/Yango demand research, demo vs commercial fill, OPPO VPN plan.
 - [Google UMP + Yandex](playbooks/GOOGLE_UMP_YANDEX.md): **paused** /
@@ -112,6 +116,13 @@ Account/category eligibility must therefore be validated **before building**.
 - [PS 5.1 encoding validator](scripts/android/validate-ps51-encoding.ps1):
   ASCII-safe / parser check for executable helpers.
 - [React Native/Expo template notes](templates/react-native-expo/README.md).
+
+## Version 1.5.1
+
+See [VERSION](VERSION). Yandex web ads privacy standard from Partner Support
+reply 2026-12-03: no global disableGrab / context-off; URL exclusions and
+data-ap-blacklist documented as advertising controls only; route categories;
+first-calc sensitive isolation held until Phase 7.
 
 ## Version 1.5.0
 

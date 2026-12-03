@@ -55,6 +55,8 @@ Maximize **lawful** advertising availability. Do **not** add voluntary universal
 ## Related playbooks
 
 - [YANDEX_ADS_SDK_STANDARD.md](./YANDEX_ADS_SDK_STANDARD.md) — SDK version baseline + integration shape.
+- [YANDEX_WEB_ADS_PRIVACY.md](./YANDEX_WEB_ADS_PRIVACY.md) — web Autoplacement privacy controls vs isolation.
+- [WEB_ADS_PRIVACY_CHECKLIST.md](../checklists/WEB_ADS_PRIVACY_CHECKLIST.md) — web route privacy checklist.
 - [YANDEX_ADS_PORTFOLIO.md](../inventory/YANDEX_ADS_PORTFOLIO.md) — portfolio version inventory.
 - [YANDEX_ADS_SDK_UPGRADE.md](../checklists/YANDEX_ADS_SDK_UPGRADE.md) — per-app upgrade QA.
 - [YANDEX_INTERNATIONAL_MONETIZATION.md](./YANDEX_INTERNATIONAL_MONETIZATION.md) — Yandex/Yango international demand research + OPPO VPN plan.
