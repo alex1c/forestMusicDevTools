@@ -2,6 +2,12 @@
 
 Generic ForestMusic release gate for substantial applications and games.
 
+**Policy:** Independent auditors must follow
+[PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md](../playbooks/PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md).
+Critical/High *policy* findings require an official source URL and exact binding
+requirement. Unresolved external risks and recommendations must not be labeled as
+confirmed violations or automatic upload blockers without owner decision.
+
 Green automated tests, static gates, and even a successful physical smoke pass
 do **not** replace an independent architectural review when the product contains
 lifecycle-sensitive systems.

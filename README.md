@@ -29,7 +29,13 @@ For a project such as `myNewAppRuStore`:
    device validation.
 
 Projects should record the exact version used, for example:
-ForestMusic DevTools: v1.2.0.
+ForestMusic DevTools: v1.5.8.
+
+## Owner policy (mandatory)
+
+Before proposing compliance restrictions or monetization cuts, agents must follow
+[PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md](playbooks/PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md)
+and [AGENTS.md](AGENTS.md).
 
 ## Windows PowerShell 5.1 compatibility
 
@@ -86,6 +92,36 @@ Account/category eligibility must therefore be validated **before building**.
   diagnostics.
 - [RuStore screenshots](playbooks/RUSTORE_SCREENSHOTS.md): clean capture,
   binary-safe physical screenshots and final listing asset QA.
+- [Ads monetization policy](playbooks/ADS_MONETIZATION_POLICY.md):
+  availability-first commercial rules for Yandex ads across ForestMusic apps.
+- [Yandex Ads SDK standard](playbooks/YANDEX_ADS_SDK_STANDARD.md):
+  portfolio RN 8.7.0 / native 8.7.0 baseline, no forced 8.7.1 override, AI skills note.
+- [Yandex Ads SDK upgrade checklist](checklists/YANDEX_ADS_SDK_UPGRADE.md):
+  per-app upgrade and QA procedure.
+- [Yandex Ads portfolio inventory](inventory/YANDEX_ADS_PORTFOLIO.md):
+  read-only version matrix and recommended upgrade order.
+- [Yandex web ads privacy](playbooks/YANDEX_WEB_ADS_PRIVACY.md):
+  Partner Support 2026-12-03 record; controls vs isolation; route categories.
+- [Yandex mobile support clarification 2026-12-04](playbooks/YANDEX_MOBILE_SUPPORT_CLARIFICATION_2026-12-04.md):
+  availability ≠ personalization consent; honest `setUserConsent`; no ads kill switch.
+- [Android Developer Verification ownership APK](playbooks/ANDROID_DEVELOPER_VERIFICATION_OWNERSHIP_APK.md):
+  minimal package-ownership APK procedure for future ForestMusic apps.
+- [Web ads privacy checklist](checklists/WEB_ADS_PRIVACY_CHECKLIST.md):
+  route classification and Phase 7 gate for sensitive tools.
+- [Yandex international monetization](playbooks/YANDEX_INTERNATIONAL_MONETIZATION.md):
+  Yandex/Yango demand research, demo vs commercial fill, OPPO VPN plan.
+- [Platform compliance and business-first](playbooks/PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md):
+  owner decision hierarchy; evidence template; EXTERNAL RISK ≠ auto-blocker; ads by default.
+- [AGENTS.md](AGENTS.md): mandatory agent entry points for compliance/monetization.
+- [Final regional consent decision](playbooks/FINAL_REGIONAL_CONSENT_DECISION.md):
+  locked Yandex first-party baseline; Play Billing countryCode Q&A; architecture.
+- [Yandex first-party consent implementation](playbooks/YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md):
+  reusable Phase 9.5 wiring standard for ForestMusic apps.
+- [Regional consent without AdMob](playbooks/REGIONAL_CONSENT_WITHOUT_ADMOB.md):
+  CMP vendor matrix (consentmanager, iubenda, Usercentrics, OSS); closed —
+  no further commercial CMP research.
+- [Google UMP + Yandex](playbooks/GOOGLE_UMP_YANDEX.md): **paused** /
+  preserved UMP+TCF architecture (no AdMob while Yandex-only).
 - [Ads and bottom layout](playbooks/ADS_AND_BOTTOM_LAYOUT.md): banner slots,
   safe area and physical layout rules.
 - [Project bootstrap](checklists/PROJECT_BOOTSTRAP.md): new-project setup.
@@ -100,6 +136,70 @@ Account/category eligibility must therefore be validated **before building**.
 - [PS 5.1 encoding validator](scripts/android/validate-ps51-encoding.ps1):
   ASCII-safe / parser check for executable helpers.
 - [React Native/Expo template notes](templates/react-native-expo/README.md).
+
+## Version 1.5.8
+
+See [VERSION](VERSION). Phase 9.8.1 lessons: stale async generations must not
+mutate current state (including failure paths); store-native prepare must be
+transactional with recoverable exact `package.json` rollback.
+[ADS_MONETIZATION_POLICY.md](playbooks/ADS_MONETIZATION_POLICY.md).
+
+## Version 1.5.7
+
+See [VERSION](VERSION). Phase 9.8 release-blocker lessons: advertising
+availability ≠ personalization consent; verify native `setUserConsent`
+arguments; check Play Billing support deadlines; store-exclusive native
+modules via dependency graphs; banner impression dedupe across SDK refresh.
+Playbooks: [ADS_MONETIZATION_POLICY.md](playbooks/ADS_MONETIZATION_POLICY.md),
+[YANDEX_ADS_SDK_STANDARD.md](playbooks/YANDEX_ADS_SDK_STANDARD.md),
+[YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md](playbooks/YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md).
+
+## Version 1.5.6
+
+See [VERSION](VERSION). Platform compliance and business-first owner policy:
+binding MUST/SHALL only; recommendations evaluated commercially; unresolved
+external risks escalate to owner; advertising available by default
+([PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md](playbooks/PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md)).
+
+## Version 1.5.4
+
+See [VERSION](VERSION). Phase 9.5 implementation standard: reusable Yandex
+first-party consent + Play Billing country gating pattern for ForestMusic apps
+([YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md](playbooks/YANDEX_FIRST_PARTY_CONSENT_IMPLEMENTATION.md)).
+
+## Version 1.5.3
+
+See [VERSION](VERSION). Final regional consent decision: Yandex first-party
+baseline locked; optional ephemeral Play Billing `countryCode` for regulatory
+UI gating only (no store/target/profile); `setUserConsent(false)` still allows
+ad requests per Yandex personalized vs non-personalized bases; no further CMP
+shopping.
+
+## Version 1.5.2
+
+See [VERSION](VERSION). Regional consent without AdMob research: CMP matrix
+(consentmanager, iubenda, Usercentrics, Didomi, Scruter/Osano); no free
+production app CMP met mandatory criteria; Yandex first-party `setUserConsent`
+documented as sufficient for Yandex-only monetization; UMP remains excluded.
+
+## Version 1.5.1
+
+See [VERSION](VERSION). Yandex web ads privacy standard from Partner Support
+reply 2026-12-03: no global disableGrab / context-off; URL exclusions and
+data-ap-blacklist documented as advertising controls only; route categories;
+first-calc sensitive isolation held until Phase 7.
+
+## Version 1.5.0
+
+See [VERSION](VERSION). Portfolio Yandex Mobile Ads audit: SDK standard
+(RN 8.7.0 → native 8.7.0; do not force 8.7.1), upgrade checklist, inventory
+matrix, recommended wave order. No production app upgrades in this release.
+
+## Version 1.4.0
+
+See [VERSION](VERSION). Research release: Yandex-only international monetization
+playbook; Google UMP path paused/preserved; no AdMob while awaiting owner
+approval of country priorities and consent approach.
 
 ## Version 1.2.0
 

@@ -1,5 +1,10 @@
 # Ads and Bottom Layout
 
+Commercial availability-first rules (no voluntary ads kill switch, separate
+personalization vs analytics, UNKNOWN ≠ treat as EEA by precaution) live in
+[ADS_MONETIZATION_POLICY.md](./ADS_MONETIZATION_POLICY.md). This playbook covers
+**geometry and layout** only.
+
 ## Default philosophy
 
 ForestMusic apps generally reserve a small banner on suitable user-facing

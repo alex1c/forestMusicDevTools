@@ -2,6 +2,8 @@
 
 Status: deployed and visually verified 2026-10-14 for Hexonica (EN/RU). This is the canonical privacy-page publishing workflow for **new and existing** ForestMusic apps across RuStore and Google Play.
 
+**Compliance:** Disclose actual processing truthfully. Do not invent consent or kill-switch requirements beyond binding law/platform/network rules — [PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md](./PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md).
+
 ## Architecture (one deployment for the whole portfolio)
 
 - App source remains in its own repository (for example `alex1c/conectCellsRustore`). App builds and releases are separate.

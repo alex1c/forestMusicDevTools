@@ -6,6 +6,13 @@ This file preserves the operational source Playbook. The rules in this
 section are the current canonical updates and take precedence where older
 sections conflict with them.
 
+### Platform compliance and business-first (owner 2026-12-03)
+
+Follow [PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md](./PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md)
+and [AGENTS.md](../AGENTS.md). Comply with binding MUST/SHALL; evaluate SHOULD;
+do not invent restrictions or voluntary ads kill switches; escalate unresolved
+external risks to the owner instead of auto-blocking release.
+
 ### Independent review is a distinct release gate
 
 For substantial applications/games, green tests and physical smoke do not

@@ -1,14 +1,33 @@
 # Google Play release gate — ForestMusic
 
-Follow [Google Play publication playbook](../playbooks/GOOGLE_PLAY_PUBLICATION.md) and [Independent review](INDEPENDENT_REVIEW.md). Required before **each app's** first Google Play release, including Hexonica.
+Follow [Google Play publication playbook](../playbooks/GOOGLE_PLAY_PUBLICATION.md),
+[Platform compliance and business-first](../playbooks/PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md)
+and [Independent review](INDEPENDENT_REVIEW.md). Required before **each app's** first Google Play release, including Hexonica.
+
+## Gate classification (business-first)
+
+Use these labels; do **not** collapse them:
+
+| Label | Use when | Blocks upload? |
+|-------|----------|----------------|
+| **PASS** | Verified against code/device/docs | No |
+| **FAIL** | Confirmed binding requirement failed | **Yes** |
+| **NOT VERIFIED** | Check not executed yet | Only if the check is itself mandatory before upload (e.g. signed AAB identity) |
+| **OWNER ACTION** | Console paste, signing secrets, business choice | Until owner completes |
+| **EXTERNAL RISK** | Residual uncertainty; no confirmed violation | **No** — escalate; owner decides |
+| **RECOMMENDED / OPTIONAL** | Non-binding guidance | **No** — adopt only for net business value |
+
+Unresolved external risks and AI “safer” preferences are **not** automatic blockers.
+Every proposed mandatory restriction needs an official URL + exact requirement
+([PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md](../playbooks/PLATFORM_COMPLIANCE_AND_BUSINESS_FIRST.md)).
 
 ## 0. Policy/account check — before build and listing
 
 - [ ] Developer account type (personal/organization) recorded.
-- [ ] Actual features reviewed against organization-only categories and specialized Play policies.
-- [ ] Medical/finance/VPN/government/sensitive cases clarified before committing to launch.
-- [ ] Target audience, ads/content and country restrictions classified truthfully.
-- [ ] **POLICY ELIGIBILITY: PASS / NEEDS CLARIFICATION / BLOCKED.** Stop if unresolved.
+- [ ] Actual features reviewed against organization-only categories and specialized Play policies (**mandatory** Play Console requirements only — cite current official text).
+- [ ] Medical/finance/VPN/government/sensitive cases clarified before committing to launch when features trigger **documented** specialized policies.
+- [ ] Target audience, ads/content and country restrictions classified truthfully; do not invent geographic cuts.
+- [ ] **POLICY ELIGIBILITY: PASS / NEEDS CLARIFICATION / BLOCKED.** Stop only for unresolved **mandatory** eligibility conflicts.
 
 ## 1. Source and configuration
 
@@ -39,6 +58,7 @@ Follow [Google Play publication playbook](../playbooks/GOOGLE_PLAY_PUBLICATION.m
 
 ## 4. Final proof
 
-- [ ] Release report stored in app repo with evidence and outstanding risks.
+- [ ] Release report stored in app repo with evidence and outstanding risks (risks labeled EXTERNAL RISK vs FAIL).
 - [ ] No declaration altered to sidestep policy; no fake tester counts; no secrets in Git.
+- [ ] No speculative monetization/geography restrictions without evidence template.
 - [ ] Verdict: READY / BLOCKED / REVIEW PENDING / REJECTED, with next exact action.
