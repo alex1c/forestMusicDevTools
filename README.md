@@ -102,6 +102,10 @@ Account/category eligibility must therefore be validated **before building**.
   read-only version matrix and recommended upgrade order.
 - [Yandex web ads privacy](playbooks/YANDEX_WEB_ADS_PRIVACY.md):
   Partner Support 2026-12-03 record; controls vs isolation; route categories.
+- [Yandex mobile support clarification 2026-12-04](playbooks/YANDEX_MOBILE_SUPPORT_CLARIFICATION_2026-12-04.md):
+  availability ≠ personalization consent; honest `setUserConsent`; no ads kill switch.
+- [Android Developer Verification ownership APK](playbooks/ANDROID_DEVELOPER_VERIFICATION_OWNERSHIP_APK.md):
+  minimal package-ownership APK procedure for future ForestMusic apps.
 - [Web ads privacy checklist](checklists/WEB_ADS_PRIVACY_CHECKLIST.md):
   route classification and Phase 7 gate for sensitive tools.
 - [Yandex international monetization](playbooks/YANDEX_INTERNATIONAL_MONETIZATION.md):
